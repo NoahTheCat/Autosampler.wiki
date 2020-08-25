@@ -51,3 +51,14 @@ This function will make the device immediately fill a single bag providing some 
 - If in `Sampling` mode: The fill can be completed before the next queued bag sample is due to be taken.
 
 To fill a bag type `Fill_Bag_Now` in the box an press the `CALL` button
+
+
+### New_Repeat_or_Begin_Period
+`Update_Repeat; Day ; Hour ; Minute` for example : `Update_Repeat;1;2;3`
+returns 1
+or
+
+`Update_Begin; Day ; Hour ; Minute` for example : `Update_Begin;1;2;3`
+returns 2
+
+if fails it returns -1
