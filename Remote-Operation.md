@@ -62,3 +62,6 @@ or
 returns 2
 
 if fails it returns -1
+
+If you are in `Sampling` mode this applies to the NEXT countdown, NOT the bag-fill that is currently counting down.
+To update the current countdown you must exit `Sampling` mode, and then re-enter it using the **Sampling_mode** function (see above)
